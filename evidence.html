@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Evidence report | RLSHarness</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./report.css"></head>
-<body><header><b><span class="logo">▤</span> RLSHarness</b><nav aria-label="Main navigation"><a href="./index.html">Policy lab</a><a href="./dataset.html">Dataset</a><a href="./evidence.html" aria-current="page">Evidence report</a></nav></header>
+<body><header><b><span class="logo">▤</span> RLSHarness</b><nav aria-label="Main navigation"><a href="./index.html">Policy lab</a><a href="./dataset.html">Dataset</a><a href="./evidence.html" aria-current="page">Evidence report</a><a href="./preflight.html">Check your database</a></nav></header>
 <main><section class="intro"><div class="eyebrow">VERIFICATION</div><h1>Policy evidence report</h1><p>Run the same checks on the original and corrected database definitions. The two runs use identical documents and identities, so the only change is the policy migration.</p></section>
 <section class="sheet"><h2>What the website checks</h2><div class="scroll"><table><thead><tr><th scope="col">Check</th><th scope="col">Evidence collected</th></tr></thead><tbody>
 <tr><th scope="row">Read and update rules</th><td>Read the installed USING expressions for documents_read and documents_edit from the PostgreSQL catalog. Compare each expression with the <a href="./contract.json">reviewed contract</a>.</td></tr>
